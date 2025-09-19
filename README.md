@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @JBaldemar
-- 👀 I’m interested in Mobile App Development for Android
-- 🌱 I’m currently learning Kotlin, API's and UX Design
-- 💞️ I’m looking to collaborate on Android apps and open source programs
+- 👀 I’m interested in App development, embedded systems, power systems, and computer architecture
+- 🌱 I’m currently learning HTML, Tailwind CSS, and Js.Node as well as React
+- 💞️ I’m looking to collaborate on open source apps and systems
 - 📫 How to reach me jesarbape2003@gmail.com, (385)-235-9835
 - 😄 Pronouns: he/him/his
 - ⚡ Fun fact: I play multiple instruments and practice basketball

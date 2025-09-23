@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @JBaldemar
 - 👀 I’m interested in App development, embedded systems, power systems, and computer architecture
-- 🌱 I’m currently learning HTML, Tailwind CSS, and Js.Node as well as React
+- 🌱 I’m currently learning HTML, Tailwind CSS, and Node.js  as well as React
 - 💞️ I’m looking to collaborate on open source apps and systems
 - 📫 How to reach me jesarbape2003@gmail.com, (385)-235-9835
 - 😄 Pronouns: he/him/his
